@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gowtham S | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Bebas Neue"', 'sans-serif'],
+                        body: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        tealTheme: {
+                            base: '#0c222b',
+                            card: '#12313d',
+                            cardHover: '#18404f',
+                            border: '#1b4b5e',
+                            light: '#e8f7f8',
+                            accent: '#38bdf8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: radial-gradient(circle at top right, #163d4d, #0b1e26 60%, #061117);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .bebas {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 0.08em;
+        }
+    </style>
+</head>
+<body class="text-tealTheme-light min-h-screen py-10 px-4 md:px-12 selection:bg-tealTheme-accent selection:text-tealTheme-base">
+
+    <div class="max-w-6xl mx-auto space-y-6">
+
+        <!-- Top Header Navigation -->
+        <header class="flex justify-between items-center bg-tealTheme-card/60 backdrop-blur-md border border-tealTheme-border/50 px-6 py-4 rounded-2xl shadow-xl">
+            <div class="bebas text-2xl tracking-widest text-tealTheme-light">
+                GOWTHAM <span class="text-tealTheme-accent">S</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://github.com/Gowthamsubramaniyam" target="_blank" class="w-10 h-10 rounded-xl bg-tealTheme-border/40 hover:bg-tealTheme-accent hover:text-tealTheme-base flex items-center justify-center transition">
+                    <i class="fa-brands fa-github text-lg"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/gowtham-s-155984420/" target="_blank" class="w-10 h-10 rounded-xl bg-tealTheme-border/40 hover:bg-tealTheme-accent hover:text-tealTheme-base flex items-center justify-center transition">
+                    <i class="fa-brands fa-linkedin-in text-lg"></i>
+                </a>
+                <a href="mailto:gowthamsubramaniyam05@gmail.com" class="px-4 py-2 rounded-xl bg-tealTheme-accent text-tealTheme-base font-semibold text-xs uppercase tracking-wider hover:opacity-90 transition">
+                    Contact
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Bento Grid (Pinterest Board Inspired) -->
+        <main class="grid grid-cols-1 md:grid-cols-12 gap-6">
+
+            <!-- Card 1: Hero Banner (Full Aesthetic Typography) -->
+            <section class="md:col-span-8 bg-gradient-to-br from-tealTheme-card to-[#0e2733] border border-tealTheme-border/60 rounded-3xl p-8 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+                <div class="flex justify-between items-start z-10">
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-tealTheme-border/40 border border-tealTheme-border text-tealTheme-accent uppercase tracking-wider">
+                        CCNA Candidate • Linux Enthusiast
+                    </span>
+                    <span class="bebas text-2xl text-tealTheme-border/80">01</span>
+                </div>
+                
+                <div class="my-10 z-10">
+                    <h1 class="bebas text-7xl sm:text-9xl leading-none text-white tracking-wider">
+                        PORT<br><span class="text-tealTheme-accent">FOLIO</span>
+                    </h1>
+                    <p class="text-xs uppercase tracking-widest text-tealTheme-light/70 mt-2 font-medium">
+                        Aspiring Network Engineer • Infrastructure Builder
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-tealTheme-border/40 text-xs text-tealTheme-light/80 z-10">
+                    <span><i class="fa-solid fa-location-dot text-tealTheme-accent mr-1"></i> Tamil Nadu, India</span>
+                    <span><i class="fa-solid fa-graduation-cap text-tealTheme-accent mr-1"></i> Angel College of Engg (2027)</span>
+                    <span><i class="fa-solid fa-phone text-tealTheme-accent mr-1"></i> +91 9944195898</span>
+                </div>
+            </section>
+
+            <!-- Card 2: Introduction / Profile -->
+            <section class="md:col-span-4 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 flex flex-col justify-between shadow-2xl">
+                <div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="bebas text-3xl tracking-wide text-white">INTRODUCTION</h2>
+                        <span class="bebas text-2xl text-tealTheme-border/80">02</span>
+                    </div>
+                    <p class="text-xs text-tealTheme-light/80 leading-relaxed mb-4">
+                        Computer Science student with hands-on experience designing, configuring, and troubleshooting enterprise and small-office networks in Cisco Packet Tracer.
+                    </p>
+                    <div class="space-y-2 text-xs">
+                        <div class="p-2.5 rounded-xl bg-tealTheme-base/50 border border-tealTheme-border/30 flex justify-between">
+                            <span class="text-tealTheme-light/60">Degree:</span>
+                            <span class="font-semibold text-white">B.E. CSE (ACET)</span>
+                        </div>
+                        <div class="p-2.5 rounded-xl bg-tealTheme-base/50 border border-tealTheme-border/30 flex justify-between">
+                            <span class="text-tealTheme-light/60">Schooling:</span>
+                            <span class="font-semibold text-white">Shanthi Nikethan HSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-4 mt-4 border-t border-tealTheme-border/40 flex items-center justify-between text-xs text-tealTheme-accent font-semibold">
+                    <span>STATUS: ACTIVE</span>
+                    <span>OPEN FOR ROLES</span>
+                </div>
+            </section>
+
+            <!-- Card 3: Skills & Toolbox -->
+            <section class="md:col-span-4 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 shadow-2xl flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="bebas text-3xl tracking-wide text-white">TECH ARSENAL</h2>
+                        <span class="bebas text-2xl text-tealTheme-border/80">03</span>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider text-tealTheme-accent font-bold mb-1.5">Networking Protocols</p>
+                            <div class="flex flex-wrap gap-1.5 text-[11px]">
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">TCP/IP</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">IPv4/IPv6</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">VLANs</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Inter-VLAN</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">DHCP / DNS</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Subnetting</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider text-tealTheme-accent font-bold mb-1.5">Tools & Simulation</p>
+                            <div class="flex flex-wrap gap-1.5 text-[11px]">
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Cisco Packet Tracer</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Wireshark</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Git / GitHub</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider text-tealTheme-accent font-bold mb-1.5">Operating Systems</p>
+                            <div class="flex flex-wrap gap-1.5 text-[11px]">
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Ubuntu Linux</span>
+                                <span class="px-2 py-0.5 rounded-md bg-tealTheme-base border border-tealTheme-border/50">Windows</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 4: Project 1 (Enterprise Network) -->
+            <section class="md:col-span-4 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 shadow-2xl flex flex-col justify-between hover:border-tealTheme-accent/50 transition">
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-[10px] font-mono text-tealTheme-accent tracking-widest">PACKET TRACER</span>
+                        <span class="bebas text-2xl text-tealTheme-border/80">04</span>
+                    </div>
+                    <h3 class="bebas text-3xl tracking-wide text-white leading-tight mb-2">ENTERPRISE NETWORK DESIGN</h3>
+                    <p class="text-xs text-tealTheme-light/70 leading-relaxed mb-4">
+                        Multi-branch enterprise network using 3 Cisco 1941 routers, 2 Cisco 2960 switches, and 6 end devices.
+                    </p>
+                    <ul class="text-xs text-tealTheme-light/80 space-y-1.5 list-disc list-inside">
+                        <li>Segmented into 6 VLANs by department.</li>
+                        <li>IEEE 802.1Q trunking with Router-on-a-Stick.</li>
+                        <li>Automated IP allocation via DHCP.</li>
+                    </ul>
+                </div>
+                <div class="pt-4 mt-4 border-t border-tealTheme-border/40 flex justify-between items-center text-[11px] text-tealTheme-accent">
+                    <span>ROUTING & SWITCHING</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </section>
+
+            <!-- Card 5: Project 2 (Small Office Network) -->
+            <section class="md:col-span-4 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 shadow-2xl flex flex-col justify-between hover:border-tealTheme-accent/50 transition">
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-[10px] font-mono text-tealTheme-accent tracking-widest">SERVER & CLIENT</span>
+                        <span class="bebas text-2xl text-tealTheme-border/80">05</span>
+                    </div>
+                    <h3 class="bebas text-3xl tracking-wide text-white leading-tight mb-2">SMALL OFFICE NETWORK</h3>
+                    <p class="text-xs text-tealTheme-light/70 leading-relaxed mb-4">
+                        Small office infrastructure with centralized DHCP, DNS, and file-sharing client-server services.
+                    </p>
+                    <ul class="text-xs text-tealTheme-light/80 space-y-1.5 list-disc list-inside">
+                        <li>DNS server for local hostname resolution.</li>
+                        <li>File server for centralized data access.</li>
+                        <li>Verified connectivity using ICMP ping.</li>
+                    </ul>
+                </div>
+                <div class="pt-4 mt-4 border-t border-tealTheme-border/40 flex justify-between items-center text-[11px] text-tealTheme-accent">
+                    <span>CLIENT-SERVER SETUP</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </section>
+
+            <!-- Card 6: Certifications -->
+            <section class="md:col-span-8 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 shadow-2xl">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="bebas text-3xl tracking-wide text-white">CERTIFICATIONS & CREDENTIALS</h2>
+                    <span class="bebas text-2xl text-tealTheme-border/80">06</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">Cisco</span>
+                        <p class="font-medium text-white mt-1">CCNA Certificate (In Progress)</p>
+                    </div>
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">Linux</span>
+                        <p class="font-medium text-white mt-1">Linux Administration Certificate</p>
+                    </div>
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">Google Cloud</span>
+                        <p class="font-medium text-white mt-1">Cybersecurity & Data Analytics</p>
+                    </div>
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">Oracle</span>
+                        <p class="font-medium text-white mt-1">AI Foundations Associate Cloud</p>
+                    </div>
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">IBM</span>
+                        <p class="font-medium text-white mt-1">Generative AI in Action</p>
+                    </div>
+                    <div class="bg-tealTheme-base/60 border border-tealTheme-border/40 p-3 rounded-2xl">
+                        <span class="text-[10px] text-tealTheme-accent uppercase font-bold">Filmmaking</span>
+                        <p class="font-medium text-white mt-1">Directed & Produced 2 Short Films</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 7: Leadership & Extracurricular -->
+            <section class="md:col-span-4 bg-tealTheme-card border border-tealTheme-border/60 rounded-3xl p-6 shadow-2xl flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-3">
+                        <h2 class="bebas text-3xl tracking-wide text-white">LEADERSHIP</h2>
+                        <span class="bebas text-2xl text-tealTheme-border/80">07</span>
+                    </div>
+                    <div class="space-y-2 text-xs text-tealTheme-light/80">
+                        <div class="border-l-2 border-tealTheme-accent pl-3">
+                            <p class="font-semibold text-white">Student Welfare Committee Head</p>
+                            <p class="text-[11px] text-tealTheme-light/60">ACET College Initiatives</p>
+                        </div>
+                        <div class="border-l-2 border-tealTheme-border pl-3">
+                            <p class="font-semibold text-white">Team Captain - Yellow Lions</p>
+                            <p class="text-[11px] text-tealTheme-light/60">College Sports Activities</p>
+                        </div>
+                        <div class="border-l-2 border-tealTheme-border pl-3">
+                            <p class="font-semibold text-white">Class Representative</p>
+                            <p class="text-[11px] text-tealTheme-light/60">Student-Faculty Coordination</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-3 border-t border-tealTheme-border/40 text-[11px] text-tealTheme-accent">
+                    Problem Solving • Teamwork • Adaptability
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center py-6 text-xs text-tealTheme-light/50 border-t border-tealTheme-border/30">
+            <p>© 2026 Gowtham S • Built with Tailwind CSS & GitHub Pages</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
